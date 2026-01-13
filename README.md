@@ -13,12 +13,12 @@ Project untuk menganalisis perubahan headcount dan retention rate karyawan secar
 
 ## Retention Rate Table
 
-![Retention Rate](assets/retention_rate.png)
+![Retention Rate](aseets/retention_rate.png)
 
 
 ## Headcount Change Table
 
-![Headcount Change](assets/headcount_change.png)
+![Headcount Change](aseets/headcount_change.png)
  
 ## Instalasi DBT
 bash
