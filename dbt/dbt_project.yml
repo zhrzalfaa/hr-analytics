@@ -1,0 +1,29 @@
+name: 'hr_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'hr_analytics'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  hr_analytics:
+    +materialized: view
+
+seeds:
+  hr_analytics:
+    +schema: analytics
+    DAFTAR_PEGAWAI:
+      +alias: daftar_pegawai
+      +column_types:
+        NIK_KARYAWAN: varchar
+        PERUSAHAAN: varchar
+        HIRE_DATE: date
+        TERMINATION_DATE: date
+        STATUS: varchar

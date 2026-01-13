@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: hr_analytics
+    schema: analytics_raw_data
+    tables:
+      - name: daftar_pegawai
+        description: semua pegawai yang bekerja di perusahaan
